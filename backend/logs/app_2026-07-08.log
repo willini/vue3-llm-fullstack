@@ -67,3 +67,15 @@
 2026-07-08 23:03:11.211 | ERROR | services.llm_service:_request_with_retry:192 - LLM 请求最终失败 (duration=7.01s): 服务端错误 (502)
 2026-07-08 23:03:11.211 | INFO  | services.llm_service:chat_stream:318 - Ollama 流式完成: model=qwen2.5:7b | chars=0 | duration=7.02s
 2026-07-08 23:03:11.211 | ERROR | routers.chat:event_generator:195 - LLM 流式失败: [service_unavailable] 服务端错误 (502)
+2026-07-08 23:06:50.727 | WARNING | routers.chat:chat_completions:155 - RAG 检索失败: The read operation timed out in query.
+2026-07-08 23:06:50.741 | INFO  | services.llm_service:create_llm_service:449 - 使用 Ollama 本地模型: qwen2.5:7b
+2026-07-08 23:06:50.758 | WARNING | services.llm_service:_request_with_retry:166 - LLM 请求异常 (attempt 1/4): service_unavailable 服务端错误 (502)
+2026-07-08 23:06:50.758 | INFO  | services.llm_service:_request_with_retry:186 - 等待 1.0s 后重试...
+2026-07-08 23:06:51.765 | WARNING | services.llm_service:_request_with_retry:166 - LLM 请求异常 (attempt 2/4): service_unavailable 服务端错误 (502)
+2026-07-08 23:06:51.765 | INFO  | services.llm_service:_request_with_retry:186 - 等待 2.0s 后重试...
+2026-07-08 23:06:53.772 | WARNING | services.llm_service:_request_with_retry:166 - LLM 请求异常 (attempt 3/4): service_unavailable 服务端错误 (502)
+2026-07-08 23:06:53.772 | INFO  | services.llm_service:_request_with_retry:186 - 等待 4.0s 后重试...
+2026-07-08 23:06:57.779 | WARNING | services.llm_service:_request_with_retry:166 - LLM 请求异常 (attempt 4/4): service_unavailable 服务端错误 (502)
+2026-07-08 23:06:57.779 | ERROR | services.llm_service:_request_with_retry:192 - LLM 请求最终失败 (duration=7.02s): 服务端错误 (502)
+2026-07-08 23:06:57.780 | INFO  | services.llm_service:chat_stream:318 - Ollama 流式完成: model=qwen2.5:7b | chars=0 | duration=7.04s
+2026-07-08 23:06:57.780 | ERROR | routers.chat:event_generator:195 - LLM 流式失败: [service_unavailable] 服务端错误 (502)
