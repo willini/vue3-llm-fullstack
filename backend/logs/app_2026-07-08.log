@@ -1,0 +1,69 @@
+2026-07-08 22:36:31.084 | INFO  | services.rag_service:_ensure_collection:36 - 创建 Chroma 集合: knowledge_docs
+2026-07-08 22:36:37.144 | INFO  | main:lifespan:23 - 启动 AI 智能答疑平台 v1.0.0
+2026-07-08 22:37:03.031 | INFO  | main:lifespan:23 - 启动 AI 智能答疑平台 v1.0.0
+2026-07-08 22:37:03.036 | INFO  | main:lifespan:25 - 数据库初始化完成
+2026-07-08 22:42:27.965 | INFO  | main:lifespan:27 - 应用关闭
+2026-07-08 22:42:57.366 | INFO  | main:lifespan:23 - 启动 AI 智能答疑平台 v1.0.0
+2026-07-08 22:42:57.368 | INFO  | main:lifespan:25 - 数据库初始化完成
+2026-07-08 22:54:29.449 | INFO  | main:lifespan:23 - 启动 AI 智能答疑平台 v1.0.0
+2026-07-08 22:54:29.451 | INFO  | main:lifespan:25 - 数据库初始化完成
+2026-07-08 22:54:34.425 | INFO  | main:lifespan:27 - 应用关闭
+2026-07-08 22:55:00.557 | INFO  | main:lifespan:27 - 应用关闭
+2026-07-08 22:55:06.230 | INFO  | main:lifespan:23 - 启动 AI 智能答疑平台 v1.0.0
+2026-07-08 22:55:06.232 | INFO  | main:lifespan:25 - 数据库初始化完成
+2026-07-08 22:55:34.719 | INFO  | main:lifespan:27 - 应用关闭
+2026-07-08 22:55:39.331 | INFO  | main:lifespan:23 - 启动 AI 智能答疑平台 v1.0.0
+2026-07-08 22:55:39.333 | INFO  | main:lifespan:25 - 数据库初始化完成
+2026-07-08 22:56:25.688 | INFO  | main:lifespan:27 - 应用关闭
+2026-07-08 22:56:32.310 | INFO  | main:lifespan:23 - 启动 AI 智能答疑平台 v1.0.0
+2026-07-08 22:56:32.316 | INFO  | main:lifespan:25 - 数据库初始化完成
+2026-07-08 22:56:39.793 | INFO  | services.llm_service:create_llm_service:441 - 使用 Ollama 本地模型: qwen2.5:7b
+2026-07-08 22:56:39.820 | ERROR | services.llm_service:_request_with_retry:173 - LLM 未知错误 (attempt 1/4): object _AsyncGeneratorContextManager can't be used in 'await' expression
+2026-07-08 22:56:39.820 | INFO  | services.llm_service:_request_with_retry:178 - 等待 1.0s 后重试...
+2026-07-08 22:56:40.821 | ERROR | services.llm_service:_request_with_retry:173 - LLM 未知错误 (attempt 2/4): object _AsyncGeneratorContextManager can't be used in 'await' expression
+2026-07-08 22:56:40.822 | INFO  | services.llm_service:_request_with_retry:178 - 等待 2.0s 后重试...
+2026-07-08 22:56:42.823 | ERROR | services.llm_service:_request_with_retry:173 - LLM 未知错误 (attempt 3/4): object _AsyncGeneratorContextManager can't be used in 'await' expression
+2026-07-08 22:56:42.823 | INFO  | services.llm_service:_request_with_retry:178 - 等待 4.0s 后重试...
+2026-07-08 22:56:46.824 | ERROR | services.llm_service:_request_with_retry:173 - LLM 未知错误 (attempt 4/4): object _AsyncGeneratorContextManager can't be used in 'await' expression
+2026-07-08 22:56:46.825 | ERROR | services.llm_service:_request_with_retry:184 - LLM 请求最终失败 (duration=7.00s): object _AsyncGeneratorContextManager can't be used in 'await' expression
+2026-07-08 22:56:46.826 | INFO  | services.llm_service:chat_stream:310 - Ollama 流式完成: model=qwen2.5:7b | chars=0 | duration=7.03s
+2026-07-08 22:56:46.826 | ERROR | routers.chat:event_generator:195 - LLM 流式失败: [unknown] object _AsyncGeneratorContextManager can't be used in 'await' expression
+2026-07-08 22:57:38.376 | INFO  | main:lifespan:27 - 应用关闭
+2026-07-08 22:57:43.310 | INFO  | main:lifespan:23 - 启动 AI 智能答疑平台 v1.0.0
+2026-07-08 22:57:43.328 | INFO  | main:lifespan:25 - 数据库初始化完成
+2026-07-08 22:57:48.851 | INFO  | services.llm_service:create_llm_service:449 - 使用 Ollama 本地模型: qwen2.5:7b
+2026-07-08 22:57:48.879 | WARNING | services.llm_service:_request_with_retry:166 - LLM 请求异常 (attempt 1/4): service_unavailable 服务端错误 (502)
+2026-07-08 22:57:48.879 | INFO  | services.llm_service:_request_with_retry:186 - 等待 1.0s 后重试...
+2026-07-08 22:57:49.888 | WARNING | services.llm_service:_request_with_retry:166 - LLM 请求异常 (attempt 2/4): service_unavailable 服务端错误 (502)
+2026-07-08 22:57:49.889 | INFO  | services.llm_service:_request_with_retry:186 - 等待 2.0s 后重试...
+2026-07-08 22:57:51.898 | WARNING | services.llm_service:_request_with_retry:166 - LLM 请求异常 (attempt 3/4): service_unavailable 服务端错误 (502)
+2026-07-08 22:57:51.898 | INFO  | services.llm_service:_request_with_retry:186 - 等待 4.0s 后重试...
+2026-07-08 22:57:55.906 | WARNING | services.llm_service:_request_with_retry:166 - LLM 请求异常 (attempt 4/4): service_unavailable 服务端错误 (502)
+2026-07-08 22:57:55.906 | ERROR | services.llm_service:_request_with_retry:192 - LLM 请求最终失败 (duration=7.03s): 服务端错误 (502)
+2026-07-08 22:57:55.907 | INFO  | services.llm_service:chat_stream:318 - Ollama 流式完成: model=qwen2.5:7b | chars=0 | duration=7.06s
+2026-07-08 22:57:55.907 | ERROR | routers.chat:event_generator:195 - LLM 流式失败: [service_unavailable] 服务端错误 (502)
+2026-07-08 22:59:09.694 | INFO  | main:lifespan:23 - 启动 AI 智能答疑平台 v1.0.0
+2026-07-08 22:59:09.700 | INFO  | main:lifespan:25 - 数据库初始化完成
+2026-07-08 23:01:47.841 | INFO  | services.llm_service:create_llm_service:449 - 使用 Ollama 本地模型: qwen2.5:7b
+2026-07-08 23:01:47.894 | WARNING | services.llm_service:_request_with_retry:166 - LLM 请求异常 (attempt 1/4): service_unavailable 服务端错误 (502)
+2026-07-08 23:01:47.894 | INFO  | services.llm_service:_request_with_retry:186 - 等待 1.0s 后重试...
+2026-07-08 23:01:48.897 | WARNING | services.llm_service:_request_with_retry:166 - LLM 请求异常 (attempt 2/4): service_unavailable 服务端错误 (502)
+2026-07-08 23:01:48.897 | INFO  | services.llm_service:_request_with_retry:186 - 等待 2.0s 后重试...
+2026-07-08 23:01:50.903 | WARNING | services.llm_service:_request_with_retry:166 - LLM 请求异常 (attempt 3/4): service_unavailable 服务端错误 (502)
+2026-07-08 23:01:50.903 | INFO  | services.llm_service:_request_with_retry:186 - 等待 4.0s 后重试...
+2026-07-08 23:01:54.908 | WARNING | services.llm_service:_request_with_retry:166 - LLM 请求异常 (attempt 4/4): service_unavailable 服务端错误 (502)
+2026-07-08 23:01:54.908 | ERROR | services.llm_service:_request_with_retry:192 - LLM 请求最终失败 (duration=7.04s): 服务端错误 (502)
+2026-07-08 23:01:54.908 | INFO  | services.llm_service:chat_stream:318 - Ollama 流式完成: model=qwen2.5:7b | chars=0 | duration=7.07s
+2026-07-08 23:01:54.908 | ERROR | routers.chat:event_generator:195 - LLM 流式失败: [service_unavailable] 服务端错误 (502)
+2026-07-08 23:03:00.499 | INFO  | main:lifespan:27 - 应用关闭
+2026-07-08 23:03:04.190 | INFO  | services.llm_service:create_llm_service:449 - 使用 Ollama 本地模型: qwen2.5:7b
+2026-07-08 23:03:04.200 | WARNING | services.llm_service:_request_with_retry:166 - LLM 请求异常 (attempt 1/4): service_unavailable 服务端错误 (502)
+2026-07-08 23:03:04.200 | INFO  | services.llm_service:_request_with_retry:186 - 等待 1.0s 后重试...
+2026-07-08 23:03:05.204 | WARNING | services.llm_service:_request_with_retry:166 - LLM 请求异常 (attempt 2/4): service_unavailable 服务端错误 (502)
+2026-07-08 23:03:05.204 | INFO  | services.llm_service:_request_with_retry:186 - 等待 2.0s 后重试...
+2026-07-08 23:03:07.207 | WARNING | services.llm_service:_request_with_retry:166 - LLM 请求异常 (attempt 3/4): service_unavailable 服务端错误 (502)
+2026-07-08 23:03:07.207 | INFO  | services.llm_service:_request_with_retry:186 - 等待 4.0s 后重试...
+2026-07-08 23:03:11.211 | WARNING | services.llm_service:_request_with_retry:166 - LLM 请求异常 (attempt 4/4): service_unavailable 服务端错误 (502)
+2026-07-08 23:03:11.211 | ERROR | services.llm_service:_request_with_retry:192 - LLM 请求最终失败 (duration=7.01s): 服务端错误 (502)
+2026-07-08 23:03:11.211 | INFO  | services.llm_service:chat_stream:318 - Ollama 流式完成: model=qwen2.5:7b | chars=0 | duration=7.02s
+2026-07-08 23:03:11.211 | ERROR | routers.chat:event_generator:195 - LLM 流式失败: [service_unavailable] 服务端错误 (502)
